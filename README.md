@@ -31,5 +31,5 @@
 <img width="1392" height="497" alt="Screenshot 2026-12-03 103417" src="https://github.com/user-attachments/assets/e5439fa8-c5db-4230-a1be-72a4d2e1ca6a" />
 ### Name: Hemaragini K
 ### Register Number: 26014761
-## RESULT:
+### RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
