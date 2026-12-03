@@ -19,7 +19,6 @@
 ###  3. With B as centre, BA 60mm, draw an arc to cut the horizontal at A.
 ###  4. Join BA to complete the configuration diagram 
 ###  5. Stimulation done using virtual labs.
-
 ### Vxy=Velocity of x with respect to y
 ### Vx=Velocity of x with respect to ground
 ### Va=100 mm/s    
